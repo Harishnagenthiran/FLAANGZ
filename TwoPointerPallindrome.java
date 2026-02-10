@@ -14,8 +14,8 @@ public class TwoPointerPallindrome {
             left++;
             right--;
         }
-        if(b) System.out.println("Palindrome");
-        else System.out.println("Not a palindrome ");
+        if(b) System.out.println("Pallindrome");
+        else System.out.println("Not a pallindrome ");
     }
     
 }
